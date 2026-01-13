@@ -1,0 +1,156 @@
+
+
+<!-- =========================
+CIBERACOSO.HTML
+Banner igual + estructura diferente
+Texto MUY EXTENSO y sustentado
+========================= -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ciberacoso</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Poppins',sans-serif;background:#f6f7ff;color:#333}
+header{
+  position:sticky;top:0;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  padding:18px 50px;
+  display:flex;justify-content:space-between;align-items:center;
+  box-shadow:0 8px 25px rgba(0,0,0,.08)
+}
+header h1{font-size:18px;color:#1f3c88}
+nav a{margin-left:22px;text-decoration:none;color:#555;font-weight:500}
+nav a:hover{color:#1f3c88}
+
+/* BANNER */
+.banner{
+  width:78%;max-width:780px;
+  margin:30px auto 90px;
+  padding:32px 28px;
+  border-radius:26px;
+  background:linear-gradient(120deg,#1f3c88,#2748a6,#1f3c88);
+  background-size:400% 400%;
+  animation:fondo 10s ease infinite;
+  color:#fff;
+  position:relative;overflow:hidden;text-align:center
+}
+@keyframes fondo{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.banner::before,.banner::after{
+  content:"";position:absolute;inset:-10px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);
+  animation:filos 3s linear infinite
+}
+.banner::after{animation-delay:1.5s}
+@keyframes filos{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.banner h2{position:relative;z-index:1;font-size:34px;animation:texto 3s ease-in-out infinite alternate}
+@keyframes texto{from{letter-spacing:1px}to{letter-spacing:4px}}
+
+/* CONTENIDO DIFERENTE */
+.cuerpo{
+  width:90%;max-width:1100px;
+  margin:0 auto 120px;
+}
+.intro{
+  max-width:850px;
+  margin:0 auto 80px;
+  font-size:17px;
+  line-height:1.9;
+}
+.bloque{
+  background:#fff;
+  padding:50px 60px;
+  border-radius:30px;
+  margin-bottom:80px;
+  box-shadow:0 25px 45px rgba(0,0,0,.1)
+}
+.bloque h3{color:#1f3c88;font-size:30px;margin-bottom:25px}
+.bloque p{font-size:16px;line-height:1.9;color:#444;margin-bottom:22px}
+.media{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:50px;
+  align-items:center;
+}
+.media video,.media img{
+  width:100%;
+  border-radius:26px;
+  box-shadow:0 25px 45px rgba(0,0,0,.18)
+}
+
+footer{background:#1f3c88;color:#fff;text-align:center;padding:35px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Redes Sociales Seguras</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="ciberacoso.html">Ciberacoso</a>
+    <a href="riesgos.html">Riesgos</a>
+    <a href="consejos.html">Consejos</a>
+    <a href="recursos.html">Recursos</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h2>El ciberacoso en las redes sociales</h2>
+</section>
+
+<section class="cuerpo">
+
+  <div class="intro">
+    El ciberacoso se ha convertido en uno de los principales problemas que enfrentan los adolescentes en el entorno digital. A diferencia del acoso tradicional, este tipo de violencia no se limita a un espacio físico ni a un horario específico, sino que puede ocurrir en cualquier momento y lugar a través de redes sociales, aplicaciones de mensajería, videojuegos en línea y plataformas digitales. Esta característica hace que sus consecuencias sean más profundas y difíciles de controlar, afectando de manera directa el bienestar emocional y psicológico de quienes lo sufren.
+  </div>
+
+  <div class="bloque">
+    <h3>¿Qué es el ciberacoso y cómo se manifiesta?</h3>
+    <p>
+      El ciberacoso es una forma de agresión que utiliza medios digitales para intimidar, humillar o dañar a una persona de manera repetitiva. Se manifiesta mediante mensajes ofensivos, amenazas, burlas constantes, difusión de rumores falsos, publicación de imágenes sin consentimiento o exclusión deliberada de grupos virtuales. Estas acciones suelen realizarse desde el anonimato, lo que facilita que el agresor actúe sin medir las consecuencias de sus actos.
+    </p>
+    <p>
+      En muchos casos, las víctimas no denuncian estas situaciones por miedo, vergüenza o desconocimiento de los mecanismos de ayuda disponibles. Esto provoca que el problema se prolongue en el tiempo, aumentando el impacto negativo en la autoestima, la confianza personal y el rendimiento académico de los adolescentes afectados.
+    </p>
+  </div>
+
+  <div class="bloque media">
+    <div>
+      <h3>Consecuencias del ciberacoso en los adolescentes</h3>
+      <p>
+        Las consecuencias del ciberacoso pueden ser graves y duraderas. A nivel emocional, las víctimas pueden experimentar ansiedad, depresión, tristeza constante y aislamiento social. En algunos casos, el daño psicológico es tan profundo que afecta la forma en que el adolescente se relaciona con su entorno, generando miedo al uso de las redes sociales o rechazo a la interacción digital.
+      </p>
+      <p>
+        Además, el ciberacoso puede repercutir en el ámbito académico, provocando bajo rendimiento escolar, falta de concentración y desmotivación. Es fundamental comprender que este tipo de violencia no es un juego ni una broma, sino un problema serio que requiere atención, prevención y acción inmediata.
+      </p>
+    </div>
+    <img src="Gemini_Generated_Image_gfnampgfnampgfna.png" alt="Imagen de ciberacoso">
+  </div>
+
+  <div class="bloque media">
+    <video controls>
+      <source src="invideo-ai-1080 Lo que NADIE te dice del ciberacoso 2026-01-12.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+    <div>
+      <h3>Prevención y actuación frente al ciberacoso</h3>
+      <p>
+        Prevenir el ciberacoso implica fomentar el respeto, la empatía y el uso responsable de las tecnologías digitales. Es importante que los adolescentes aprendan a proteger su privacidad, a no compartir información personal con desconocidos y a configurar adecuadamente la seguridad de sus cuentas en redes sociales.
+      </p>
+      <p>
+        En caso de ser víctima de ciberacoso, se recomienda no responder a las agresiones, guardar evidencias, bloquear y denunciar al agresor, y buscar apoyo en adultos de confianza, docentes o autoridades educativas. La educación digital y el acompañamiento son herramientas clave para reducir este problema y construir entornos virtuales más seguros.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+Proyecto Educativo · Seguridad en Redes Sociales · 2025 – 2026
+</footer>
+
+</body>
+</html>
